@@ -7,7 +7,7 @@ import { Button } from '@/components/ui/button';
 import { ScrollArea } from '@/components/ui/scroll-area';
 import { Logo } from '@/components/logo';
 import { cn } from '@/lib/utils';
-import { formatDistanceToNow } from 'date-fns';
+import { ClientOnlyTime } from './client-only-time';
 
 interface NoteListProps {
   notes: Note[];
@@ -86,16 +86,15 @@ export function NoteList({
                     >
                       {note.content.substring(0, 80) || 'No content'}
                     </p>
-                    <p
-                     className={cn(
-                      'text-xs truncate',
-                      activeNoteId === note.id
-                        ? 'text-primary-foreground/60'
-                        : 'text-muted-foreground/80'
-                    )}
-                    >
-                      {formatDistanceToNow(new Date(note.createdAt), { addSuffix: true })}
-                    </p>
+                    <ClientOnlyTime
+                      timestamp={note.createdAt}
+                      className={cn(
+                        'text-xs truncate',
+                        activeNoteId === note.id
+                          ? 'text-primary-foreground/60'
+                          : 'text-muted-foreground/80'
+                      )}
+                    />
                   </div>
                 </button>
               </li>
