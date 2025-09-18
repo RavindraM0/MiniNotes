@@ -163,7 +163,7 @@ export function NoteEditor({ note, onUpdate, onDelete, onBack }: NoteEditorProps
             value={title}
             onChange={(e) => setTitle(e.target.value)}
             placeholder="Untitled Note"
-            className="border-none bg-transparent p-0 text-3xl md:text-4xl font-bold tracking-tight shadow-none focus-visible:ring-0 mb-6"
+            className="border-none bg-transparent p-0 text-3xl md:text-4xl font-bold tracking-tight shadow-none focus-visible:ring-0 mb-6 font-headline"
             />
             <Textarea
             value={content}
