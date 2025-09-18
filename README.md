@@ -28,4 +28,4 @@ To run this project on your local machine, you'll need to have Node.js and npm i
     npm run dev
     ```
 
-The application will be available at [http://localhost:9002](http://localhost:9002).
+The application will be available at [http://localhost:3000](http://localhost:3000).
